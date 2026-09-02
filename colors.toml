@@ -1,0 +1,36 @@
+# Terminal color palette for term-color-swatch.
+# Indexes are 256-color ANSI values used by colors.bash and swatch.sh.
+
+[meta]
+name = 'webhook-payloads'
+description = 'Calm colors for reading webhook payload dumps.'
+background = 'dark'
+
+[colors]
+prompt = 39
+command = 81
+path = 114
+success = 84
+warning = 214
+error = 203
+muted = 245
+accent = 177
+
+[labels]
+prompt = 'prompt'
+command = 'command'
+path = 'path'
+success = 'ok'
+warning = 'warn'
+error = 'error'
+muted = 'muted'
+accent = 'accent'
+
+[swatch]
+columns = 4
+sample = 'POST /hooks/github'
+
+[payload]
+event = 'pull_request'
+action = 'opened'
+repository = 'octo/terminal-colors'
